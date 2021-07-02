@@ -1,5 +1,8 @@
 ### Looks: Metal Themes Library and Color Palette Viewer Software
 
+***
+
+
 The purpose of this software is to provide metal themes and to facilitate color comparisons and selections. 
 
 User can:
