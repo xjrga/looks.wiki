@@ -1,4 +1,4 @@
-Looks: Metal Themes Library and Color Palette Viewer Software
+### Looks: Metal Themes Library and Color Palette Viewer Software
 
 Installation
 1. Download desktop app from [looks](https://sourceforge.net/projects/looks/)
