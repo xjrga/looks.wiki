@@ -1,3 +1,5 @@
+### Metal Themes Library and Color Palette Viewer Software
+
 Welcome to the Looks: Metal Themes Library and Color Palette Software wiki!
 
 The purpose of this software is to facilitate color comparisons and selection. User can create different color combinations and export them as a text file. Users can then import them and recreate the color palettes. Users can easily share these text files.
