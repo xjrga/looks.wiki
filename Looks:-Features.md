@@ -1,4 +1,4 @@
-Metal Themes Library and Color Palette Viewer Software
+Looks: Metal Themes Library and Color Palette Viewer Software
 
 Features
 * Metal Themes Library
