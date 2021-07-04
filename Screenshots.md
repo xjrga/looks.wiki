@@ -9,6 +9,6 @@
 ***
 
 ![Looks Screenshot](https://xjrga.github.io/looks/images/palette_viewer_export.png)
-### Looks Screenshot
+### Looks Screenshot: Exporting Color Palette
 
 ***
