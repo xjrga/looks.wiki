@@ -1,9 +1,4 @@
-### Looks: Metal Themes Library
+### Color Scheme: Color Picker and Eyedropper
 
 ***
-We wish to extend you a warm welcome. Enjoy!
-***
-The purpose of this software is to provide new application metal themes.
-
-User can:
-* try new metal themes
+Pick your favorite colors and share them with colorscheme.
