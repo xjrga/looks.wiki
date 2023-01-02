@@ -1,5 +1,2 @@
-### Color Scheme: Color Picker and Eyedropper
-
-***
-
+### Looks: Metal Themes Library
 
